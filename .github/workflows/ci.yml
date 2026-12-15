@@ -56,7 +56,7 @@ jobs:
     runs-on: ubuntu-latest
     services:
       faktory:
-        image: docker.contribsys.com/contribsys/faktory-ent:1.4.0
+        image: docker.contribsys.com/contribsys/faktory-ent:1.10.0
         credentials:
           username: ${{ secrets.FAKTORY_REGISTRY_USERNAME }}
           password: ${{ secrets.FAKTORY_REGISTRY_PASSWORD }}
